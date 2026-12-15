@@ -134,7 +134,7 @@ h1 i{font-style:normal;color:var(--orange)}
 </div>
 
 <script>
-const KEY="c6192780103a59c8d32b0fa58f0897df",BASE="https://ws.audioscrobbler.com/2.0/",USER="Aysai",PH="2a96cbd8b46e442fc41c2b86b821562f";
+const KEY="65321698171666582717a2941aafd384",BASE="https://ws.audioscrobbler.com/2.0/",USER="Aysai",PH="2a96cbd8b46e442fc41c2b86b821562f";
 const $=id=>document.getElementById(id);
 const api=(m,p={})=>fetch(BASE+"?"+new URLSearchParams({method:m,user:USER,api_key:KEY,format:"json",...p})).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>{if(d.error)throw Error(d.message);return d});
 const esc=s=>{const d=document.createElement("div");d.textContent=s||"";return d.innerHTML};
